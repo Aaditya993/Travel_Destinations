@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Destinations Explorer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            color: #fff;
+            background: url('https://i.pinimg.com/1200x/28/25/19/2825195f25a06510ece64dcef33cf8bc.jpg') no-repeat center fixed;
+            background-size: cover;
+            overflow-x: hidden;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.4);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: 1fr 3fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        aside {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 15px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: center;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            display: block;
+        }
+
+        .card p {
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.4);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Travel Destinations Explorer</h1>
+        <p>Discover amazing places around the world</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="beaches.html">Beaches</a>
+        <a href="mountains.html">Mountains</a>
+        <a href="cities.html">Cities</a>
+        <a href="heritage.html">Heritage</a>
+    </nav>
+
+    <main>
+        <aside>
+            <h3>Categories</h3>
+            <ul>
+                <li>Beaches</li>
+                <li>Mountains</li>
+                <li>Cities</li>
+                <li>Heritage</li>
+            </ul>
+        </aside>
+
+        <section class="gallery">
+            <div class="card">
+                <img src="https://i.pinimg.com/1200x/4b/6e/a2/4b6ea29909e0dfe290a84b2856cdfe67.jpg">
+                <p>Bali — Tropical Paradise</p>
+            </div>
+
+            <div class="card">
+                <img src="https://i.pinimg.com/1200x/e0/13/c1/e013c126176768d6ef5c987dcdcf0882.jpg">
+                <p>Ladakh — High Passes</p>
+            </div>
+
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/e4/97/69/e49769cd30c5515f5cdef8ad489a2248.jpg">
+                <p>Paris — City of Romance</p>
+            </div>
+
+            <div class="card">
+                <img src="https://i.pinimg.com/1200x/45/66/59/456659310a7277aac0deff5f5a8ae8da.jpg">
+                <p>Rome — Eternal City</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Travel Destinations Aaditya Bhosale</p>
+    </footer>
+
+</body>
+
+</html>
